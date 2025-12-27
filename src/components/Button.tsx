@@ -46,7 +46,7 @@ export const Button: React.FC<ButtonProps> = ({
     >
       {loading ? (
         <ActivityIndicator
-          color={variant === 'outline' ? '#007AFF' : '#fff'}
+          color={variant === 'outline' ? '#1A2B4D' : '#fff'}
           size="small"
         />
       ) : (
@@ -78,15 +78,15 @@ const styles = StyleSheet.create({
     width: '100%',
   },
   primary: {
-    backgroundColor: '#007AFF',
+    backgroundColor: '#1A2B4D',
   },
   secondary: {
     backgroundColor: '#6c757d',
   },
   outline: {
-    backgroundColor: 'transparent',
+    backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#007AFF',
+    borderColor: '#1A2B4D',
   },
   danger: {
     backgroundColor: '#dc3545',
@@ -105,7 +105,7 @@ const styles = StyleSheet.create({
     color: '#fff',
   },
   outlineText: {
-    color: '#007AFF',
+    color: '#1A2B4D',
   },
   dangerText: {
     color: '#fff',
